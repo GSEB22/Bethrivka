@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=960, height=1080, initial-scale=1">
+<title>פיטום הקטורת - בית הכנסת בית רבקה</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    width: 960px;
+    height: 1080px;
+    overflow: hidden;
+    background: radial-gradient(circle at 50% 18%, #fdfbf6 0%, #f3ead8 58%, #e6d7bd 100%);
+    font-family: "David Libre", "Frank Ruhl Libre", "SBL Hebrew", "Ezra SIL", "Times New Roman", serif;
+    color: #0f2142;
+  }
+
+  .screen {
+    width: 960px;
+    height: 1080px;
+    padding: 14px 22px 16px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    border: 4px solid #c69738;
+  }
+
+  .screen::before {
+    content: "";
+    position: absolute;
+    inset: 7px;
+    border: 1.5px solid rgba(198, 151, 56, 0.55);
+    pointer-events: none;
+  }
+
+  .header {
+    height: 112px;
+    flex: 0 0 112px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(135deg, #fbf7ee 0%, #efe3cb 100%);
+    border: 2px solid #c69738;
+    border-radius: 16px;
+    padding: 6px 22px;
+    box-shadow: 0 4px 14px rgba(15, 33, 66, 0.08);
+  }
+
+  .logo-wrap {
+    width: 96px;
+    height: 96px;
+    flex: 0 0 96px;
+    display: grid;
+    place-items: center;
+  }
+
+  .logo {
+    width: 92px;
+    height: 92px;
+    border: 3px solid #c69738;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #fffaf0;
+    color: #8c6218;
+    font-size: 14px;
+    font-weight: 800;
+    text-align: center;
+  }
+
+  .title-block {
+    flex: 1;
+    text-align: center;
+    padding: 0 10px;
+  }
+
+  .synagogue-name {
+    font-size: 19px;
+    font-weight: 700;
+    color: #8c6218;
+    margin-bottom: 1px;
+  }
+
+  .main-title {
+    font-size: 43px;
+    font-weight: 800;
+    color: #0b224b;
+    line-height: 1;
+  }
+
+  .subtitle {
+    font-size: 17px;
+    font-weight: 600;
+    color: #1e3b70;
+    margin-top: 3px;
+  }
+
+  .content {
+    min-height: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 6px;
+    margin-top: 8px;
+  }
+
+  .card, .pesukim-card {
+    flex-shrink: 0;
+  }
+
+  .card {
+    background: rgba(255, 253, 248, 0.92);
+    border: 1.8px solid #cfa349;
+    border-radius: 12px;
+    padding: 7px 14px;
+  }
+
+  .card p {
+    font-size: 20.5px;
+    line-height: 1.24;
+    text-align: justify;
+    color: #0d1f3f;
+  }
+
+  .highlight-blue {
+    color: #0c2b63;
+    font-weight: 800;
+  }
+
+  .highlight-gold {
+    color: #8a5b0c;
+    font-weight: 800;
+  }
+
+  .pesukim-card {
+    background: linear-gradient(135deg, #0d2552 0%, #153875 100%);
+    border: 2px solid #d4a644;
+    border-radius: 12px;
+    padding: 7px 14px;
+  }
+
+  .pesukim-card p {
+    font-size: 19.5px;
+    line-height: 1.22;
+    text-align: center;
+    color: #fdf8ec;
+    font-weight: 600;
+  }
+
+  .verse-gold {
+    color: #f7d37e;
+    font-weight: 700;
+  }
+</style>
+</head>
+<body>
+<div class="screen">
+  <header class="header">
+    <div class="logo-wrap"><div class="logo">בֵּית<br>רִבְקָה</div></div>
+    <div class="title-block">
+      <div class="synagogue-name">בֵּית הַכְּנֶסֶת בֵּית רִבְקָה • נְתַנְיָה</div>
+      <h1 class="main-title">פִּטּוּם הַקְּטֹרֶת</h1>
+      <div class="subtitle">סְגֻלָּה בְּדוּקָה לִשְׁמִירָה, בְּרִיאוּת וּפַרְנָסָה טוֹבָה</div>
+    </div>
+    <div class="logo-wrap"><div class="logo">בֵּית<br>רִבְקָה</div></div>
+  </header>
+
+  <main class="content">
+    <section class="card"><p>
+      <span class="highlight-blue">אַתָּה הוּא יְיָ אֱלֹהֵינוּ</span> שֶׁהִקְטִירוּ אֲבוֹתֵינוּ לְפָנֶיךָ אֶת קְטֹרֶת הַסַּמִּים בִּזְמַן שֶׁבֵּית הַמִּקְדָּשׁ הָיָה קַיָּם, כַּאֲשֶׁר צִוִּיתָ אוֹתָם עַל יַד מֹשֶׁה נְבִיאֶךָ, כַּכָּתוּב בְּתוֹרָתֶךָ: וַיֹּאמֶר יְיָ אֶל מֹשֶׁה קַח לְךָ סַמִּים נָטָף וּשְׁחֵלֶת וְחֶלְבְּנָה, סַמִּים וּלְבֹנָה זַכָּה, בַּד בְּבַד יִהְיֶה: וְעָשִׂיתָ אֹתָהּ קְטֹרֶת רֹקַח מַעֲשֵׂה רוֹקֵחַ, מְמֻלָּח טָהוֹר קֹדֶשׁ: וְשָׁחַקְתָּ מִמֶּנָּה הָדֵק, וְנָתַתָּה מִמֶּנָּה לִפְנֵי הָעֵדֻת בְּאֹהֶל מוֹעֵד אֲשֶׁר אִוָּעֵד לְךָ שָׁמָּה, קֹדֶשׁ קָדָשִׁים תִּהְיֶה לָכֶם: וְנֶאֱמַר: וְהִקְטִיר עָלָיו אַהֲרֹן קְטֹרֶת סַמִּים, בַּבֹּקֶר בַּבֹּקֶר בְּהֵיטִיבוֹ אֶת הַנֵּרֹת יַקְטִירֶנָּה: וּבְהַעֲלֹת אַהֲרֹן אֶת הַנֵּרֹת בֵּין הָעַרְבַּיִם יַקְטִירֶנָּה, קְטֹרֶת תָּמִיד לִפְנֵי יְיָ לְדֹרֹתֵיכֶם:
+    </p></section>
+
+    <section class="card"><p>
+      <span class="highlight-gold">תָּנוּ רַבָּנַן:</span> פִּטּוּם הַקְּטֹרֶת כֵּיצַד. שְׁלֹשׁ מֵאוֹת וְשִׁשִּׁים וּשְׁמוֹנָה מָנִים הָיוּ בָהּ. שְׁלֹשׁ מֵאוֹת וְשִׁשִּׁים וַחֲמִשָּׁה כְּמִנְיַן יְמוֹת הַחַמָּה, מָנֶה לְכָל יוֹם, פְּרָס בְּשַׁחֲרִית וּפְרָס בֵּין הָעַרְבַּיִם. וּשְׁלֹשָׁה מָנִים יְתֵרִים, שֶׁמֵּהֶם מַכְנִיס כֹּהֵן גָּדוֹל מְלֹא חָפְנָיו בְּיוֹם הַכִּפּוּרִים, וּמַחֲזִירָן לַמַּכְתֶּשֶׁת בְּעֶרֶב יוֹם הַכִּפּוּרִים, וְשׁוֹחֲקָן יָפֶה יָפֶה כְּדֵי שֶׁתְּהֵא דַקָּה מִן הַדַּקָּה.
+    </p></section>
+
+    <section class="card"><p>
+      <span class="highlight-blue">וְאַחַד עָשָׂר סַמְּמָנִים הָיוּ בָהּ, וְאֵלּוּ הֵן:</span> (א) הַצֳּרִי, (ב) וְהַצִּפֹּרֶן, (ג) הַחֶלְבְּנָה, (ד) וְהַלְּבוֹנָה, מִשְׁקַל שִׁבְעִים שִׁבְעִים מָנֶה. (ה) מוֹר, (ו) וּקְצִיעָה, (ז) שִׁבֹּלֶת נֵרְדְּ, (ח) וְכַרְכֹּם, מִשְׁקַל שִׁשָּׁה עָשָׂר שִׁשָּׁה עָשָׂר מָנֶה. (ט) הַקֹּשְׁטְ שְׁנֵים עָשָׂר, (י) וְקִלּוּפָה שְׁלֹשָׁה, (יא) וְקִנָּמוֹן תִּשְׁעָה. בֹּרִית כַּרְשִׁינָא תִּשְׁעָה קַבִּין. יֵין קַפְרִיסִין סְאִין תְּלָתָא וְקַבִּין תְּלָתָא, וְאִם אֵין לוֹ יֵין קַפְרִיסִין מֵבִיא חֲמַר חִיוַרְיָן עַתִּיק. מֶלַח סְדוֹמִית רֹבַע הַקַּב. מַעֲלֶה עָשָׁן כָּל שֶׁהוּא. רַבִּי נָתָן הַבַּבְלִי אוֹמֵר: אַף כִּפַּת הַיַּרְדֵּן כָּל שֶׁהִיא. וְאִם נָתַן בָּהּ דְּבַשׁ פְּסָלָהּ, וְאִם חִסֵּר אַחַת מִכָּל סַמְּמָנֶיהָ חַיָּב מִיתָה:
+    </p></section>
+
+    <section class="card"><p>
+      <span class="highlight-gold">רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר:</span> הַצֳּרִי אֵינוֹ אֶלָּא שְׁרָף הַנּוֹטֵף מֵעֲצֵי הַקְּטָף. בֹּרִית כַּרְשִׁינָא לְמָה הִיא בָאָה, כְּדֵי לְיַפּוֹת בָּהּ אֶת הַצִּפֹּרֶן כְּדֵי שֶׁתְּהֵא נָאָה. יֵין קַפְרִיסִין לְמָה הוּא בָא, כְּדֵי לִשְׁרוֹת בּוֹ אֶת הַצִּפֹּרֶן כְּדֵי שֶׁתְּהֵא עַזָּה. וַהֲלֹא מֵי רַגְלַיִם יָפִין לָהּ, אֶלָּא שֶׁאֵין מִכְנִיסִין מֵי רַגְלַיִם בַּמִּקְדָּשׁ מִפְּנֵי הַכָּבוֹד: <span class="highlight-blue">תַּנְיָא רַבִּי נָתָן אוֹמֵר:</span> כְּשֶׁהוּא שׁוֹחֵק אוֹמֵר הָדֵק הֵיטֵב הֵיטֵב הָדֵק, מִפְּנֵי שֶׁהַקּוֹל יָפֶה לַבְּשָׂמִים. פִּטְּמָהּ לַחֲצָאִין כְּשֵׁרָה, לְשָׁלִישׁ וּלְרָבִיעַ לֹא שָׁמַעְנוּ. אָמַר רַבִּי יְהוּדָה: זֶה הַכְּלָל, אִם כְּמִדָּתָהּ כְּשֵׁרָה לַחֲצָאִין, וְאִם חִסֵּר אַחַת מִכָּל סַמְּמָנֶיהָ חַיָּב מִיתָה: <span class="highlight-gold">תָּנֵי בַּר קַפָּרָא:</span> אַחַת לְשִׁשִּׁים אוֹ לְשִׁבְעִים שָׁנָה הָיְתָה בָאָה שֶׁל שִׁירַיִם לַחֲצָאִין. וְעוֹד תָּנֵי בַּר קַפָּרָא: אִלּוּ הָיָה נוֹתֵן בָּהּ קָרְטוֹב שֶׁל דְּבַשׁ אֵין אָדָם יָכוֹל לַעֲמֹד מִפְּנֵי רֵיחָהּ, וְלָמָּה אֵין מְעָרְבִין בָּהּ דְּבַשׁ, מִפְּנֵי שֶׁהַתּוֹרָה אָמְרָה כִּי כָל שְׂאֹר וְכָל דְּבַשׁ לֹא תַקְטִירוּ מִמֶּנּוּ אִשֶּׁה לַיָ:
+    </p></section>
+
+    <section class="pesukim-card"><p>
+      <span class="verse-gold">יְיָ צְבָאוֹת עִמָּנוּ מִשְׂגָּב לָנוּ אֱלֹהֵי יַעֲקֹב סֶלָה:</span> (ג' פעמים) •
+      <span class="verse-gold">יְיָ צְבָאוֹת אַשְׁרֵי אָדָם בֹּטֵחַ בָּךְ:</span> (ג' פעמים) •
+      <span class="verse-gold">יְיָ הוֹשִׁיעָה הַמֶּלֶךְ יַעֲנֵנוּ בְיוֹם קָרְאֵנוּ:</span> (ג' פעמים) •
+      אַתָּה סֵתֶר לִי מִצַּר תִּצְּרֵנִי רָנֵּי פַלֵּט תְּסוֹבְבֵנִי סֶלָה: וְעָרְבָה לַייָ מִנְחַת יְהוּדָה וִירוּשָׁלַיִם כִּימֵי עוֹלָם וּכְשָׁנִים קַדְמֹנִיּוֹת:
+    </p></section>
+  </main>
+</div>
+</body>
+</html>
